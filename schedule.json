@@ -212,11 +212,23 @@
       "day": "Sat 11/28",
       "events": [
         {
-          "time": "9:30 AM – 10:30 AM",
+          "time": "9:00 AM – 10:00 AM",
+          "title": "Kenny Lawson",
+          "type": "excel",
+          "people": [
+            "Dame"
+          ],
+          "players": [],
+          "note": "",
+          "loc": "san-clemente"
+        },
+        {
+          "time": "10:00 AM – 11:00 AM",
           "title": "Colby Jones @ San Clemente",
           "type": "excel",
           "people": [
-            "Anthony"
+            "Anthony",
+            "Dame"
           ],
           "players": [],
           "note": "",
