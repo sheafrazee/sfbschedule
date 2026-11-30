@@ -75,7 +75,8 @@
           "title": "Colby Jones @ San Clemente",
           "type": "excel",
           "people": [
-            "Anthony"
+            "Anthony",
+            "Smitty"
           ],
           "players": [],
           "note": "",
@@ -155,7 +156,7 @@
           ],
           "players": [],
           "note": "",
-          "loc": "loc-mwbdxphi42l"
+          "loc": "loc-mv4ixegz8xk"
         },
         {
           "time": "9:45 AM – 11:00 AM",
@@ -163,7 +164,6 @@
           "type": "excel",
           "people": [
             "Anthony",
-            "Nick C",
             "Smitty"
           ],
           "players": [],
