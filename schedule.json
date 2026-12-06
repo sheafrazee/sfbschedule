@@ -26,7 +26,7 @@
         },
         {
           "time": "3:00 PM – 4:00 PM",
-          "title": "Illan @ Clava",
+          "title": "Audrina @ Clava",
           "type": "other",
           "people": [
             "Anthony"
@@ -37,7 +37,7 @@
         },
         {
           "time": "4:00 PM – 5:00 PM",
-          "title": "Group @ Clava: ",
+          "title": "Illan @ Clava: ",
           "type": "other",
           "people": [
             "Anthony"
@@ -52,15 +52,23 @@
       "day": "Tue 12/8",
       "events": [
         {
-          "time": "8:00 AM – 9:30 AM",
+          "time": "11:00 AM – 12:30 PM",
           "title": "Colby Jones @ San Clemente",
           "type": "excel",
           "people": [
             "Anthony",
-            "Smitty",
             "Dame",
-            "Miguel Llanas"
+            "Nick C"
           ],
+          "players": [],
+          "note": "",
+          "loc": "san-clemente"
+        },
+        {
+          "time": "4:00 PM – 5:00 PM",
+          "title": "Group @ Clava",
+          "type": "other",
+          "people": [],
           "players": [],
           "note": "",
           "loc": "san-clemente"
@@ -126,17 +134,28 @@
           "loc": "loc-mxc0rjra0tc"
         },
         {
-          "time": "10:15 AM – 11:30 AM",
+          "time": "10:15 AM – 11:45 AM",
           "title": "Colby Jones @ San Clemente",
           "type": "excel",
           "people": [
             "Anthony",
-            "Smitty",
-            "Nick C"
+            "Nick C",
+            "Dame"
           ],
           "players": [],
           "note": "",
           "loc": "san-clemente"
+        },
+        {
+          "time": "4:00 PM – 5:00 PM",
+          "title": "Lucas 1/5 @ Clava: ",
+          "type": "other",
+          "people": [
+            "Anthony"
+          ],
+          "players": [],
+          "note": "",
+          "loc": "loc-mwbdxphi42l"
         }
       ]
     },
@@ -144,7 +163,7 @@
       "day": "Fri 12/11",
       "events": [
         {
-          "time": "6:30 AM – 7:30 AM",
+          "time": "6:15 AM – 7:30 AM",
           "title": "Maxwell 2/5, Jude 3/5, Ryan 1/5 @ CDM",
           "type": "other",
           "people": [
@@ -172,11 +191,13 @@
       "day": "Sat 12/12",
       "events": [
         {
-          "time": "9:00 AM – 10:15 AM",
+          "time": "9:00 AM – 10:30 AM",
           "title": "Colby Jones @ San Clemente",
           "type": "excel",
           "people": [
-            "Anthony"
+            "Anthony",
+            "Dame",
+            "Nick C"
           ],
           "players": [],
           "note": "",
