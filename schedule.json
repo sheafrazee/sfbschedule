@@ -1,23 +1,22 @@
 {
-  "weekTitle": "Week of Nov 30 – Dec 6",
+  "weekTitle": "Week of Dec 7 – 13",
   "days": [
     {
-      "day": "Mon 11/30",
+      "day": "Mon 12/7",
       "events": [
         {
-          "time": "9:45 AM – 11:00 AM",
+          "time": "7:30 AM – 9:00 AM",
           "title": "Colby Jones @ San Clemente",
           "type": "excel",
           "people": [
-            "Anthony",
-            "Smitty"
+            "Anthony"
           ],
           "players": [],
           "note": "",
           "loc": "san-clemente"
         },
         {
-          "time": "1:00 PM – 2:15 PM",
+          "time": "1:00 PM – 2:30 PM",
           "title": "ABA/Delta @ MAP #17",
           "type": "other",
           "people": [],
@@ -27,7 +26,7 @@
         },
         {
           "time": "3:00 PM – 4:00 PM",
-          "title": "Audrina 1/5 @ Clava",
+          "title": "Illan @ Clava",
           "type": "other",
           "people": [
             "Anthony"
@@ -38,7 +37,7 @@
         },
         {
           "time": "4:00 PM – 5:00 PM",
-          "title": "Group @ Clava: Russ",
+          "title": "Group @ Clava: ",
           "type": "other",
           "people": [
             "Anthony"
@@ -50,10 +49,10 @@
       ]
     },
     {
-      "day": "Tue 12/1",
+      "day": "Tue 12/8",
       "events": [
         {
-          "time": "10:15 AM – 11:30 AM",
+          "time": "8:00 AM – 9:30 AM",
           "title": "Colby Jones @ San Clemente",
           "type": "excel",
           "people": [
@@ -69,8 +68,17 @@
       ]
     },
     {
-      "day": "Wed 12/2",
+      "day": "Wed 12/9",
       "events": [
+        {
+          "time": "7:00 AM – 8:00 AM",
+          "title": "Mike Tedla @ Vanguard",
+          "type": "other",
+          "people": [],
+          "players": [],
+          "note": "",
+          "loc": "loc-mxc0rjra0tc"
+        },
         {
           "time": "9:45 AM – 11:00 AM",
           "title": "Colby Jones @ San Clemente",
@@ -84,7 +92,7 @@
           "loc": "san-clemente"
         },
         {
-          "time": "1:00 PM – 2:15 PM",
+          "time": "1:00 PM – 2:30 PM",
           "title": "ABA/Delta @ MAP #18",
           "type": "other",
           "people": [],
@@ -93,8 +101,8 @@
           "loc": "map"
         },
         {
-          "time": "3:00 PM – 4:00 PM",
-          "title": "Audrina 2/5 @ Clava",
+          "time": "4:00 PM – 5:00 PM",
+          "title": "Group @ Clava: ",
           "type": "other",
           "people": [
             "Anthony"
@@ -106,8 +114,17 @@
       ]
     },
     {
-      "day": "Thu 12/3",
+      "day": "Thu 12/10",
       "events": [
+        {
+          "time": "6:00 AM – 7:00 AM",
+          "title": "Mike Tedla @ Vanguard",
+          "type": "other",
+          "people": [],
+          "players": [],
+          "note": "",
+          "loc": "loc-mxc0rjra0tc"
+        },
         {
           "time": "10:15 AM – 11:30 AM",
           "title": "Colby Jones @ San Clemente",
@@ -124,7 +141,7 @@
       ]
     },
     {
-      "day": "Fri 12/4",
+      "day": "Fri 12/11",
       "events": [
         {
           "time": "6:30 AM – 7:30 AM",
@@ -152,7 +169,7 @@
       ]
     },
     {
-      "day": "Sat 12/5",
+      "day": "Sat 12/12",
       "events": [
         {
           "time": "9:00 AM – 10:15 AM",
@@ -168,7 +185,7 @@
       ]
     },
     {
-      "day": "Sun 12/6",
+      "day": "Sun 12/13",
       "events": []
     }
   ],
