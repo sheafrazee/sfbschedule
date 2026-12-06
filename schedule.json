@@ -102,17 +102,6 @@
           "players": [],
           "note": "",
           "loc": "loc-mwbdxphi42l"
-        },
-        {
-          "time": "4:00 PM – 5:00 PM",
-          "title": "Group @ Clava: ",
-          "type": "other",
-          "people": [
-            "Anthony"
-          ],
-          "players": [],
-          "note": "",
-          "loc": "loc-mwbdxphi42l"
         }
       ]
     },
@@ -126,24 +115,11 @@
           "people": [
             "Anthony",
             "Smitty",
-            "Nick C",
-            "Shep",
-            "Mike C"
+            "Nick C"
           ],
           "players": [],
           "note": "",
           "loc": "san-clemente"
-        },
-        {
-          "time": "4:00 PM – 5:00 PM",
-          "title": "Lucas 5/5 @ Clava",
-          "type": "other",
-          "people": [
-            "Anthony"
-          ],
-          "players": [],
-          "note": "",
-          "loc": "ogp"
         }
       ]
     },
@@ -183,10 +159,7 @@
           "title": "Colby Jones @ San Clemente",
           "type": "excel",
           "people": [
-            "Anthony",
-            "Smitty",
-            "Nick C",
-            "Dame"
+            "Anthony"
           ],
           "players": [],
           "note": "",
