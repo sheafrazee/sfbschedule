@@ -6,7 +6,7 @@
       "events": [
         {
           "time": "7:30 AM – 9:00 AM",
-          "title": "Colby Jones @ San Clemente",
+          "title": "Colby Jones - Workout",
           "type": "excel",
           "people": [
             "Anthony"
@@ -53,7 +53,7 @@
       "events": [
         {
           "time": "11:00 AM – 12:30 PM",
-          "title": "Colby Jones @ San Clemente",
+          "title": "Colby Jones - Live Play",
           "type": "excel",
           "people": [
             "Anthony",
@@ -68,7 +68,9 @@
           "time": "4:00 PM – 5:00 PM",
           "title": "Group @ Clava",
           "type": "other",
-          "people": [],
+          "people": [
+            "Anthony"
+          ],
           "players": [],
           "note": "",
           "loc": "san-clemente"
@@ -82,14 +84,16 @@
           "time": "7:00 AM – 8:00 AM",
           "title": "Mike Tedla @ Vanguard",
           "type": "other",
-          "people": [],
+          "people": [
+            "Anthony"
+          ],
           "players": [],
           "note": "",
           "loc": "loc-mxc0rjra0tc"
         },
         {
           "time": "9:45 AM – 11:00 AM",
-          "title": "Colby Jones @ San Clemente",
+          "title": "Colby Jones - Shooting Only",
           "type": "excel",
           "people": [
             "Anthony",
@@ -128,14 +132,16 @@
           "time": "6:00 AM – 7:00 AM",
           "title": "Mike Tedla @ Vanguard",
           "type": "other",
-          "people": [],
+          "people": [
+            "Anthony"
+          ],
           "players": [],
           "note": "",
           "loc": "loc-mxc0rjra0tc"
         },
         {
           "time": "10:15 AM – 11:45 AM",
-          "title": "Colby Jones @ San Clemente",
+          "title": "Colby Jones - Live Play",
           "type": "excel",
           "people": [
             "Anthony",
@@ -175,7 +181,7 @@
         },
         {
           "time": "9:45 AM – 11:00 AM",
-          "title": "Colby Jones @ San Clemente",
+          "title": "Colby Jones - Shooting Only",
           "type": "excel",
           "people": [
             "Anthony",
@@ -192,7 +198,7 @@
       "events": [
         {
           "time": "9:00 AM – 10:30 AM",
-          "title": "Colby Jones @ San Clemente",
+          "title": "Colby Jones - Live Play",
           "type": "excel",
           "people": [
             "Anthony",
