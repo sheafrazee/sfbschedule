@@ -38,7 +38,7 @@
         },
         {
           "time": "4:00 PM – 5:00 PM",
-          "title": "Group @ Clava:",
+          "title": "Group @ Clava: Russ",
           "type": "other",
           "people": [
             "Anthony"
@@ -201,6 +201,12 @@
       "id": "loc-mwbdxphi42l",
       "name": "Clava",
       "url": "https://maps.app.goo.gl/1BDNZNywuDX5TNKCA",
+      "note": ""
+    },
+    {
+      "id": "loc-mxc0rjra0tc",
+      "name": "Vanguard University",
+      "url": "55 Fair Dr, Costa Mesa, CA 92626",
       "note": ""
     }
   ]
