@@ -5,7 +5,7 @@
       "day": "Mon 12/7",
       "events": [
         {
-          "time": "7:30 AM – 9:00 AM",
+          "time": "9:00 AM – 10:30 AM",
           "title": "Colby Jones - Workout",
           "type": "excel",
           "people": [
@@ -57,23 +57,25 @@
           "type": "excel",
           "people": [
             "Anthony",
-            "Dame",
-            "Nick C"
+            "Nick C",
+            "Mike T",
+            "Shep",
+            "Miguel L"
           ],
           "players": [],
           "note": "",
           "loc": "san-clemente"
         },
         {
-          "time": "4:00 PM – 5:00 PM",
-          "title": "Group @ Clava",
+          "time": "3:30 PM – 4:30 PM",
+          "title": "Group @ Clava: ",
           "type": "other",
           "people": [
             "Anthony"
           ],
           "players": [],
           "note": "",
-          "loc": "san-clemente"
+          "loc": "loc-mwbdxphi42l"
         }
       ]
     },
@@ -113,7 +115,7 @@
           "loc": "map"
         },
         {
-          "time": "4:00 PM – 5:00 PM",
+          "time": "3:30 PM – 4:30 PM",
           "title": "Group @ Clava: ",
           "type": "other",
           "people": [
@@ -146,22 +148,13 @@
           "people": [
             "Anthony",
             "Nick C",
-            "Dame"
+            "Dame",
+            "B Hall",
+            "Shep"
           ],
           "players": [],
           "note": "",
           "loc": "san-clemente"
-        },
-        {
-          "time": "4:00 PM – 5:00 PM",
-          "title": "Lucas 1/5 @ Clava: ",
-          "type": "other",
-          "people": [
-            "Anthony"
-          ],
-          "players": [],
-          "note": "",
-          "loc": "loc-mwbdxphi42l"
         }
       ]
     },
@@ -190,6 +183,17 @@
           "players": [],
           "note": "",
           "loc": "san-clemente"
+        },
+        {
+          "time": "4:00 PM – 5:00 PM",
+          "title": "Lucas 1/5 @ Clava: ",
+          "type": "other",
+          "people": [
+            "Anthony"
+          ],
+          "players": [],
+          "note": "",
+          "loc": "loc-mwbdxphi42l"
         }
       ]
     },
@@ -203,7 +207,9 @@
           "people": [
             "Anthony",
             "Dame",
-            "Nick C"
+            "Nick C",
+            "Shep",
+            "Dylan T"
           ],
           "players": [],
           "note": "",
