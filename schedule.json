@@ -6,14 +6,14 @@
       "events": [
         {
           "time": "6:30 AM – 7:30 AM",
-          "title": "Dao @ Clava",
+          "title": "Mike Tedla @ Vanguard",
           "type": "other",
           "people": [
             "Anthony"
           ],
           "players": [],
           "note": "",
-          "loc": "loc-mwbdxphi42l"
+          "loc": "loc-mxc0rjra0tc"
         },
         {
           "time": "8:30 AM – 10:00 AM",
@@ -156,23 +156,23 @@
           "players": [],
           "note": "",
           "loc": "san-clemente"
-        }
-      ]
-    },
-    {
-      "day": "Fri 12/18",
-      "events": [
+        },
         {
-          "time": "6:00 AM – 7:00 AM",
-          "title": "Mike Tedla @ Vanguard",
+          "time": "3:30 PM – 4:30 PM",
+          "title": "Dao @ Clava",
           "type": "other",
           "people": [
             "Anthony"
           ],
           "players": [],
           "note": "",
-          "loc": "loc-mxc0rjra0tc"
-        },
+          "loc": "loc-mwbdxphi42l"
+        }
+      ]
+    },
+    {
+      "day": "Fri 12/18",
+      "events": [
         {
           "time": "9:45 AM – 11:00 AM",
           "title": "Colby Jones - Shooting Only",
