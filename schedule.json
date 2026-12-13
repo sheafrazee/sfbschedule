@@ -25,8 +25,8 @@
           "loc": "map"
         },
         {
-          "time": "3:00 PM – 4:00 PM",
-          "title": "Audrina @ Clava",
+          "time": "3:45 PM – 4:45 PM",
+          "title": "Audrina 3/5 @ Clava: ",
           "type": "other",
           "people": [
             "Anthony"
@@ -36,8 +36,8 @@
           "loc": "loc-mwbdxphi42l"
         },
         {
-          "time": "4:00 PM – 5:00 PM",
-          "title": "Illan @ Clava: ",
+          "time": "4:45 PM – 5:45 PM",
+          "title": "Illan 2/5 @ Clava: ",
           "type": "other",
           "people": [
             "Anthony"
@@ -67,8 +67,8 @@
           "loc": "san-clemente"
         },
         {
-          "time": "3:30 PM – 4:30 PM",
-          "title": "Group @ Clava: ",
+          "time": "3:30 PM – 4:15 PM",
+          "title": "Group @ Clava: Russ",
           "type": "other",
           "people": [
             "Anthony"
@@ -116,7 +116,7 @@
         },
         {
           "time": "3:30 PM – 4:30 PM",
-          "title": "Group @ Clava: ",
+          "title": "Group @ Clava:  Russ",
           "type": "other",
           "people": [
             "Anthony"
@@ -163,7 +163,7 @@
       "events": [
         {
           "time": "6:15 AM – 7:30 AM",
-          "title": "Maxwell 2/5, Jude 3/5, Ryan 1/5 @ CDM",
+          "title": "Maxwell 3/5, Ryan 2/5 @ CDM",
           "type": "other",
           "people": [
             "Anthony"
@@ -177,8 +177,7 @@
           "title": "Colby Jones - Shooting Only",
           "type": "excel",
           "people": [
-            "Anthony",
-            "Smitty"
+            "Anthony"
           ],
           "players": [],
           "note": "",
@@ -205,11 +204,7 @@
           "title": "Colby Jones - Live Play",
           "type": "excel",
           "people": [
-            "Anthony",
-            "Dame",
-            "Nick C",
-            "Shep",
-            "Dylan T"
+            "Anthony"
           ],
           "players": [],
           "note": "",
