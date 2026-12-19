@@ -57,7 +57,9 @@
           "title": "Colby Jones - Live Play",
           "type": "excel",
           "people": [
-            "Anthony"
+            "Anthony",
+            "Miguel",
+            "Nick C"
           ],
           "players": [],
           "note": "",
@@ -121,7 +123,7 @@
           "title": "Mike Tedla @ Vanguard",
           "type": "other",
           "people": [
-            "Anthony"
+            "Dame"
           ],
           "players": [],
           "note": "",
@@ -132,7 +134,7 @@
           "title": "Maxwell 3/5, Ryan 2/5 @ CDM",
           "type": "other",
           "people": [
-            "Anthony"
+            "Ali"
           ],
           "players": [],
           "note": "",
@@ -143,12 +145,24 @@
           "title": "Colby Jones - Live Play",
           "type": "excel",
           "people": [
-            "Anthony",
-            "Smitty"
+            "Dame",
+            "Nick C",
+            "Miguel"
           ],
           "players": [],
           "note": "",
           "loc": "san-clemente"
+        },
+        {
+          "time": "3:30 PM – 4:30 PM",
+          "title": "Lucas 1/5 @ Clava: ",
+          "type": "other",
+          "people": [
+            "Miguel"
+          ],
+          "players": [],
+          "note": "",
+          "loc": "loc-mwbdxphi42l"
         }
       ]
     },
@@ -156,23 +170,22 @@
       "day": "Fri 12/18",
       "events": [
         {
-          "time": "9:45 AM – 11:00 AM",
+          "time": "10:30 AM – 11:45 AM",
           "title": "Colby Jones - Shooting Only",
           "type": "excel",
           "people": [
-            "Anthony",
-            "Smitty"
+            "Nick C"
           ],
           "players": [],
           "note": "",
           "loc": "san-clemente"
         },
         {
-          "time": "4:00 PM – 5:00 PM",
-          "title": "Lucas 1/5 @ Clava: ",
+          "time": "3:00 PM – 4:00 PM",
+          "title": "James @ Clava: ",
           "type": "other",
           "people": [
-            "Anthony"
+            "Colby"
           ],
           "players": [],
           "note": "",
@@ -188,8 +201,7 @@
           "title": "Colby Jones - Live Play",
           "type": "excel",
           "people": [
-            "Anthony",
-            "Smitty"
+            "Nick C"
           ],
           "players": [],
           "note": "",
