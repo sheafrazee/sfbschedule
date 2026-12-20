@@ -1,136 +1,137 @@
 {
-  "weekTitle": "Week of Dec 14 – 20",
+  "weekTitle": "Week of Dec 21 – 27",
   "days": [
     {
-      "day": "Mon 12/14",
-      "events": [
-        {
-          "time": "6:30 AM – 7:30 AM",
-          "title": "Mike Tedla @ Vanguard",
-          "type": "other",
-          "people": [
-            "Anthony"
-          ],
-          "players": [],
-          "note": "",
-          "loc": "loc-mxc0rjra0tc"
-        },
-        {
-          "time": "8:30 AM – 10:00 AM",
-          "title": "Colby Jones - Workout",
-          "type": "excel",
-          "people": [
-            "Anthony",
-            "Smitty"
-          ],
-          "players": [],
-          "note": "",
-          "loc": "san-clemente"
-        },
-        {
-          "time": "1:00 PM – 2:30 PM",
-          "title": "ABA/Delta @ MAP #19",
-          "type": "other",
-          "people": [],
-          "players": [],
-          "note": "",
-          "loc": "map"
-        }
-      ]
-    },
-    {
-      "day": "Tue 12/15",
-      "events": [
-        {
-          "time": "6:30 AM – 7:30 AM",
-          "title": "Dao @ Clava",
-          "type": "other",
-          "people": [
-            "Anthony"
-          ],
-          "players": [],
-          "note": "",
-          "loc": "loc-mwbdxphi42l"
-        },
-        {
-          "time": "10:15 AM – 11:45 AM",
-          "title": "Colby Jones - Live Play",
-          "type": "excel",
-          "people": [
-            "Anthony",
-            "Miguel",
-            "Nick C"
-          ],
-          "players": [],
-          "note": "",
-          "loc": "san-clemente"
-        },
-        {
-          "time": "3:30 PM – 4:30 PM",
-          "title": "Group @ Clava: Russ, Mason",
-          "type": "other",
-          "people": [
-            "Anthony"
-          ],
-          "players": [],
-          "note": "",
-          "loc": "loc-mwbdxphi42l"
-        }
-      ]
-    },
-    {
-      "day": "Wed 12/16",
-      "events": [
-        {
-          "time": "9:30 AM – 10:45 AM",
-          "title": "Colby Jones - Shooting Only",
-          "type": "excel",
-          "people": [
-            "Anthony",
-            "Smitty"
-          ],
-          "players": [],
-          "note": "",
-          "loc": "san-clemente"
-        },
-        {
-          "time": "1:00 PM – 2:30 PM",
-          "title": "ABA/Delta @ MAP #20",
-          "type": "other",
-          "people": [],
-          "players": [],
-          "note": "",
-          "loc": "map"
-        },
-        {
-          "time": "3:30 PM – 4:30 PM",
-          "title": "Group @ Clava:  Russ",
-          "type": "other",
-          "people": [
-            "Anthony"
-          ],
-          "players": [],
-          "note": "",
-          "loc": "loc-mwbdxphi42l"
-        }
-      ]
-    },
-    {
-      "day": "Thu 12/17",
+      "day": "Mon 12/21",
       "events": [
         {
           "time": "7:00 AM – 8:00 AM",
-          "title": "Mike Tedla @ Vanguard",
+          "title": "MIke Tedla",
           "type": "other",
           "people": [
-            "Dame"
+            "Anthony"
           ],
           "players": [],
           "note": "",
-          "loc": "loc-mxc0rjra0tc"
+          "loc": "loc-mwbdxphi42l"
         },
         {
-          "time": "8:30 AM – 9:45 AM",
+          "time": "3:00 PM – 4:00 PM",
+          "title": "Aiden ",
+          "type": "other",
+          "people": [
+            "Jung"
+          ],
+          "players": [],
+          "note": "",
+          "loc": "loc-mwbdxphi42l"
+        },
+        {
+          "time": "4:00 PM – 5:00 PM",
+          "title": "Dao ",
+          "type": "other",
+          "people": [
+            "Jung"
+          ],
+          "players": [],
+          "note": "",
+          "loc": "loc-mwbdxphi42l"
+        }
+      ]
+    },
+    {
+      "day": "Tue 12/22",
+      "events": [
+        {
+          "time": "1:00 PM – 2:00 PM",
+          "title": "Aiden ",
+          "type": "other",
+          "people": [
+            "Anthony"
+          ],
+          "players": [],
+          "note": "",
+          "loc": "loc-mwbdxphi42l"
+        },
+        {
+          "time": "3:00 PM – 4:00 PM",
+          "title": "Group @ Excel",
+          "type": "other",
+          "people": [
+            "Anthony"
+          ],
+          "players": [],
+          "note": "",
+          "loc": "loc-mwbdxphi42l"
+        },
+        {
+          "time": "4:00 PM – 5:00 PM",
+          "title": "Lucas 2/5",
+          "type": "other",
+          "people": [
+            "Anthony"
+          ],
+          "players": [],
+          "note": "",
+          "loc": "loc-mwbdxphi42l"
+        }
+      ]
+    },
+    {
+      "day": "Wed 12/23",
+      "events": [
+        {
+          "time": "7:00 AM – 8:00 AM",
+          "title": "Mike Tedla ",
+          "type": "other",
+          "people": [
+            "Anthony"
+          ],
+          "players": [],
+          "note": "",
+          "loc": "loc-mxv0tzpgkmw"
+        },
+        {
+          "time": "1:00 PM – 2:00 PM",
+          "title": "Aiden ",
+          "type": "other",
+          "people": [
+            "Jung"
+          ],
+          "players": [],
+          "note": "",
+          "loc": "loc-mwbdxphi42l"
+        },
+        {
+          "time": "2:00 PM – 3:00 PM",
+          "title": "Ilan 3/5",
+          "type": "other",
+          "people": [
+            "Jung"
+          ],
+          "players": [],
+          "note": "",
+          "loc": "loc-mwbdxphi42l"
+        },
+        {
+          "time": "3:00 PM – 4:00 PM",
+          "title": "Group @ Clava",
+          "type": "other",
+          "people": [
+            "Anthony",
+            "Jung"
+          ],
+          "players": [],
+          "note": "",
+          "loc": "loc-mwbdxphi42l"
+        }
+      ]
+    },
+    {
+      "day": "Thu 12/24",
+      "events": [
+        {
+          "time": "10:45 AM – 12:00 PM",
           "title": "Maxwell 3/5, Ryan 2/5 @ CDM",
           "type": "other",
           "people": [
@@ -139,78 +140,19 @@
           "players": [],
           "note": "",
           "loc": "loc-mv4ixegz8xk"
-        },
-        {
-          "time": "11:00 AM – 12:30 PM",
-          "title": "Colby Jones - Live Play",
-          "type": "excel",
-          "people": [
-            "Dame",
-            "Nick C",
-            "Miguel"
-          ],
-          "players": [],
-          "note": "",
-          "loc": "san-clemente"
-        },
-        {
-          "time": "3:30 PM – 4:30 PM",
-          "title": "Lucas 1/5 @ Clava: ",
-          "type": "other",
-          "people": [
-            "Miguel"
-          ],
-          "players": [],
-          "note": "",
-          "loc": "loc-mwbdxphi42l"
         }
       ]
     },
     {
-      "day": "Fri 12/18",
-      "events": [
-        {
-          "time": "10:30 AM – 11:45 AM",
-          "title": "Colby Jones - Shooting Only",
-          "type": "excel",
-          "people": [
-            "Nick C"
-          ],
-          "players": [],
-          "note": "",
-          "loc": "san-clemente"
-        },
-        {
-          "time": "3:00 PM – 4:00 PM",
-          "title": "James @ Clava",
-          "type": "other",
-          "people": [
-            "Colby"
-          ],
-          "players": [],
-          "note": "",
-          "loc": "loc-mwbdxphi42l"
-        }
-      ]
+      "day": "Fri 12/25",
+      "events": []
     },
     {
-      "day": "Sat 12/19",
-      "events": [
-        {
-          "time": "9:00 AM – 10:30 AM",
-          "title": "Colby Jones - Live Play",
-          "type": "excel",
-          "people": [
-            "Nick C"
-          ],
-          "players": [],
-          "note": "",
-          "loc": "san-clemente"
-        }
-      ]
+      "day": "Sat 12/26",
+      "events": []
     },
     {
-      "day": "Sun 12/20",
+      "day": "Sun 12/27",
       "events": []
     }
   ],
@@ -250,6 +192,12 @@
       "name": "Vanguard University",
       "url": "55 Fair Dr, Costa Mesa, CA 92626",
       "note": ""
+    },
+    {
+      "id": "loc-mxv0tzpgkmw",
+      "name": "Excel",
+      "url": "15350 Barranca Pkwy Irvine, CA",
+      "note": "Park in the back"
     }
   ]
 }
