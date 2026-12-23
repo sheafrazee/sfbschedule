@@ -109,19 +109,7 @@
     },
     {
       "day": "Thu 12/24",
-      "events": [
-        {
-          "time": "10:45 AM – 12:00 PM",
-          "title": "Maxwell 3/5, Ryan 2/5 @ CDM",
-          "type": "other",
-          "people": [
-            "Ali"
-          ],
-          "players": [],
-          "note": "",
-          "loc": "loc-mv4ixegz8xk"
-        }
-      ]
+      "events": []
     },
     {
       "day": "Fri 12/25",
