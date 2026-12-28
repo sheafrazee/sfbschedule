@@ -3,27 +3,14 @@
   "days": [
     {
       "day": "Mon 12/28",
-      "events": [
-        {
-          "time": "10:00 AM – 11:30 AM",
-          "title": "Kimme @ Clava",
-          "type": "other",
-          "people": [
-            "Jung",
-            "Miguel"
-          ],
-          "players": [],
-          "note": "",
-          "loc": "loc-mwbdxphi42l"
-        }
-      ]
+      "events": []
     },
     {
       "day": "Tue 12/29",
       "events": [
         {
           "time": "3:00 PM – 4:00 PM",
-          "title": "Audrina",
+          "title": "Audrina 4/5",
           "type": "other",
           "people": [
             "Jung"
@@ -60,8 +47,20 @@
           "loc": "loc-mxc0rjra0tc"
         },
         {
+          "time": "10:00 AM – 11:30 AM",
+          "title": "Kimme @ Clava",
+          "type": "other",
+          "people": [
+            "Jung",
+            "Miguel"
+          ],
+          "players": [],
+          "note": "",
+          "loc": "loc-mwbdxphi42l"
+        },
+        {
           "time": "2:00 PM – 3:00 PM",
-          "title": "Audrina",
+          "title": "Audrina 5/5",
           "type": "other",
           "people": [
             "Jung"
@@ -111,7 +110,7 @@
           ],
           "players": [],
           "note": "",
-          "loc": "loc-mwbdxphi42l"
+          "loc": "loc-mxc0rjra0tc"
         }
       ]
     },
