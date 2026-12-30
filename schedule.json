@@ -21,7 +21,7 @@
         },
         {
           "time": "4:00 PM – 5:00 PM",
-          "title": "Group:",
+          "title": "Group: Justin Stone",
           "type": "other",
           "people": [
             "Jung"
@@ -36,18 +36,7 @@
       "day": "Wed 12/30",
       "events": [
         {
-          "time": "7:00 AM – 8:00 AM",
-          "title": "Mike Tedla",
-          "type": "other",
-          "people": [
-            "Dame"
-          ],
-          "players": [],
-          "note": "",
-          "loc": "loc-mxc0rjra0tc"
-        },
-        {
-          "time": "10:00 AM – 11:30 AM",
+          "time": "9:00 AM – 10:30 AM",
           "title": "Kimme @ Clava",
           "type": "other",
           "people": [
@@ -70,23 +59,11 @@
           "loc": "loc-mwbdxphi42l"
         },
         {
-          "time": "3:00 PM – 4:00 PM",
-          "title": "Group @ Clava",
-          "type": "other",
-          "people": [
-            "Miguel",
-            "Jung"
-          ],
-          "players": [],
-          "note": "",
-          "loc": "loc-mwbdxphi42l"
-        },
-        {
           "time": "4:00 PM – 5:00 PM",
           "title": "Lucas 3/5",
           "type": "other",
           "people": [
-            "Miguel"
+            "Colby R"
           ],
           "players": [],
           "note": "",
@@ -96,7 +73,19 @@
     },
     {
       "day": "Thu 12/31",
-      "events": []
+      "events": [
+        {
+          "time": "7:00 AM – 8:00 AM",
+          "title": "Mike Tedla",
+          "type": "other",
+          "people": [
+            "Dame"
+          ],
+          "players": [],
+          "note": "",
+          "loc": "loc-mxc0rjra0tc"
+        }
+      ]
     },
     {
       "day": "Fri 1/1",
