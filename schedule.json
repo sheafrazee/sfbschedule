@@ -89,19 +89,7 @@
     },
     {
       "day": "Fri 1/1",
-      "events": [
-        {
-          "time": "7:00 AM – 8:00 AM",
-          "title": "Mike Tedla",
-          "type": "other",
-          "people": [
-            "Dame"
-          ],
-          "players": [],
-          "note": "",
-          "loc": "loc-mxv0tzpgkmw"
-        }
-      ]
+      "events": []
     },
     {
       "day": "Sat 1/2",
